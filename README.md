@@ -44,10 +44,11 @@ Copy the directory. Give the copy its own git history with `git init` after remo
 
 1. Change `name` in `package.json`.
 2. Set `VITE_APP_TITLE` in `.env.example`, and copy that file to `.env`.
-3. Replace `src/greet.ts` and the call in `src/main.ts` with the program.
+3. Replace `src/greet.ts` and the call in `src/main.ts` with the program. [Layouts and UIs](docs/ui.md) covers building the page from the DOM and CSS.
 
 ## Documentation
 
 - [Initialization](docs/initialization.md) — prerequisites, copying this repo, and scaffolding with `pnpm create vite`.
 - [Configuration](docs/configuration.md) — the TypeScript configs, Vite, the HTML entry, and env variables.
 - [Setup](docs/setup.md) — install, scripts, the dev server, the production build, and the editor.
+- [Layouts and UIs](docs/ui.md) — building the page from TypeScript and the DOM, laying it out with CSS, and when to reach for a framework.
